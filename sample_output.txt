@@ -1,0 +1,11 @@
+===== TIC TAC TOE GAME =====
+Player 1: X
+Player 2: O
+
+ X | X | X
+---|---|---
+ 4 | O | 6
+---|---|---
+ 7 | O | 9
+
+Player X wins!
